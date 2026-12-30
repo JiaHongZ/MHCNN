@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If using this code for published research, please cite the associated scholarly publication."
+type: software
+title: "MHCNN research implementation"
+repository-code: "https://github.com/JiaHongZ/MHCNN"
+preferred-citation:
+  type: article
+  title: "A Multi-Head Convolutional Neural Network With Multi-path Attention Improves Image Denoising"
+  authors:
+    - family-names: "Zhang"
+      given-names: "Jiahong"
+    - family-names: "Qu"
+      given-names: "Meijun"
+    - family-names: "Wang"
+      given-names: "Ye"
+    - family-names: "Cao"
+      given-names: "Lihong"
+  year: 2022
+  journal: "PRICAI"
+  url: "https://arxiv.org/abs/2204.12736"
